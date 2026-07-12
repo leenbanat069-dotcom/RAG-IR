@@ -127,4 +127,11 @@ Below are the actual performance metrics of the VSM model (`lnc.ltc`) evaluated 
 *   **Query**: *"is it possible to relate the available pressure distributions for an ogive forebody at zero angle of attack to the lower surface pressures of an equivalent ogive forebody at angle of attack ."*
 *   **Top-10 Precision**: **0.20** (Matches in Top-10: `56`, `57` out of the 5 ground truth relevant documents).
 
+---
 
+## 👥 Development Team
+
+- **LEEN BANAT**
+- **MOHAMMED QUDAH**
+- **HALA SMADI**
+- **RAZAN MOMANI**
